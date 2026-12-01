@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Meet Me in the Middle — Find the Perfect Spot for Everyone</title>
+    <title>Meet Me in the Middle — Find a fair place to meet</title>
     <meta name="description"
-        content="Stop arguing about where to meet. Meet Me in the Middle finds the fairest spot for your whole group — live, together, in seconds." />
+        content="Stop arguing about where to meet. Share one link, everyone adds where they're coming from, and get spots where nobody drives much longer than anyone else." />
+    <meta name="theme-color" content="#f6f3ee" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Kodchasan:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Kodchasan:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="icon" href="images/icon-192.webp" type="image/webp">
@@ -18,275 +18,202 @@
 </head>
 
 <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Nav -->
-    <nav>
-        <a href="#" class="nav-brand">
-            <img src="images/meetmeinthemiddle-logo.webp" alt="Pin" width="28" height="35">
-            <span class="nav-name">Meet Me in the Middle</span>
-        </a>
-        <div class="nav-links">
-            <a href="#how-it-works" class="nav-link">How it works</a>
-            <a href="#features" class="nav-link">Features</a>
-            <a href="https://app.meetmeinthemiddle.app" class="nav-btn">Open App →</a>
+    <header class="nav">
+        <div class="wrap nav-inner">
+            <a href="/" class="brand">
+                <img src="images/meetmeinthemiddle-logo.webp" alt="" width="28" height="35">
+                <span>Meet Me in the Middle</span>
+            </a>
+            <nav class="nav-links" aria-label="Main">
+                <a href="#how-it-works">How it works</a>
+                <a href="#features">Features</a>
+                <a href="https://app.meetmeinthemiddle.app" class="btn btn-ink">Open the app</a>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero -->
-    <section class="hero">
-        <div class="hero-pin">
-            <img src="images/meetmeinthemiddle-logo.webp" alt="Meet Me in the Middle" width="120" height="154">
-        </div>
+    <main id="main">
+        <!-- Hero -->
+        <section class="wrap hero">
+            <div class="hero-copy">
+                <span class="pill">Free · No account · Gone after 6 hours</span>
+                <h1>Find a place that&rsquo;s fair for everyone.</h1>
+                <p class="lead">Stop arguing about where to meet. Share one link, everyone drops a pin, and we find
+                    spots where nobody drives much longer than anyone else.</p>
+                <div class="hero-actions">
+                    <a href="https://app.meetmeinthemiddle.app" class="btn btn-accent btn-lg">
+                        Start a meetup
+                        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                    </a>
+                    <a href="#how-it-works" class="btn btn-outline btn-lg">See how it works</a>
+                </div>
+                <p class="note">Works in any phone or computer browser. Nothing to download.</p>
+            </div>
 
-        <h1>Meet Me in the Middle</h1>
-
-        <p class="hero-sub">
-            Stop arguing about where to meet. Share a link, everyone drops a pin, and the app finds the fairest spot —
-            live, together, in seconds.
-        </p>
-
-        <a href="https://app.meetmeinthemiddle.app" class="btn-green">
-            Create New Meeting &nbsp;→
-        </a>
-
-        <div class="store-row">
-            <!-- iOS -->
-            <a href="#" class="store-btn">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                    <path
-                        d="M17.05 12.54c-.02-2.75 2.25-4.07 2.35-4.14-1.28-1.87-3.27-2.13-3.98-2.16-1.69-.17-3.31 1-4.17 1-.86 0-2.18-.98-3.59-.95C5.84 6.32 4.09 7.38 3.13 9.01c-1.92 3.33-.49 8.25 1.38 10.95.92 1.32 2 2.8 3.43 2.75 1.37-.06 1.89-.88 3.56-.88s2.13.88 3.59.85c1.48-.03 2.42-1.35 3.32-2.67.56-.82.95-1.72 1.17-2.67-2.62-1-2.59-4.69-.83-5.69l-.7-.11z"
-                        fill="#111" />
-                    <path
-                        d="M14.67 4.7c.75-.92 1.25-2.19 1.12-3.47-1.08.05-2.42.74-3.2 1.66-.69.8-1.3 2.1-1.13 3.34 1.21.08 2.46-.62 3.21-1.53z"
-                        fill="#111" />
+            <!-- Animated walkthrough -->
+            <figure class="demo" id="demo" aria-label="A 12-second walkthrough of the app">
+                <svg class="demo-map" aria-hidden="true" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+                    <rect width="800" height="500" fill="#ece7df" />
+                    <path d="M-10 90 C 180 140, 440 30, 810 100 L 810 -10 L -10 -10 Z" fill="#d3e4ec" />
+                    <ellipse cx="640" cy="380" rx="100" ry="56" fill="#d3e4ec" />
+                    <rect x="70" y="330" width="190" height="110" rx="24" fill="#dce6d3" />
+                    <g stroke="#fff" stroke-width="13" fill="none" stroke-linecap="round"><path d="M-10 230 L 810 260" /><path d="M400 -10 L 425 510" /></g>
+                    <g stroke="#fff" stroke-width="5" fill="none"><path d="M-10 320 L 810 340" /><path d="M160 -10 L 180 510" /><path d="M630 -10 L 600 510" /><path d="M-10 440 L 810 455" /><path d="M-10 150 L 810 170" /></g>
+                    <path d="M-10 230 L 810 260" stroke="#f4c46a" stroke-width="7" fill="none" stroke-linecap="round" />
+                    <g class="d-routes">
+                        <path d="M150 150 C 240 190, 320 220, 400 240" stroke="#2563eb" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round" fill="none" />
+                        <path d="M660 360 C 580 310, 500 270, 412 244" stroke="#c2410c" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round" fill="none" />
+                    </g>
+                    <circle class="d-ring" cx="405" cy="242" r="46" fill="#d7263d" />
                 </svg>
-                <div class="store-text">
-                    <span class="store-label">Download on the</span>
-                    <span class="store-name">App Store</span>
+                <span class="d-pin d-pin-a" aria-hidden="true">M</span>
+                <span class="d-pin d-pin-b" aria-hidden="true">S</span>
+                <img class="d-logo" src="images/meetmeinthemiddle-logo.webp" alt="">
+                <div class="d-caption"><span class="d-num" id="d-num">1</span><span id="d-text" aria-live="polite">Send the link to your group</span></div>
+                <div class="d-card">
+                    <div class="d-card-top"><strong>Juniper Kitchen</strong><span class="badge-fair">Fairest</span></div>
+                    <div class="d-times"><span class="dot" style="background:#2563eb"></span>Mark 14 min<span class="dot" style="background:#c2410c;margin-left:10px"></span>Sam 15 min</div>
+                    <div class="d-btn" id="d-btn">Pick this spot</div>
                 </div>
-            </a>
+                <button type="button" class="d-pause" id="d-pause" aria-label="Pause demo">
+                    <svg class="i-pause" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1" /><rect x="14" y="4" width="4" height="16" rx="1" /></svg>
+                    <svg class="i-play" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z" /></svg>
+                </button>
+            </figure>
+        </section>
 
-            <!-- Android -->
-            <a href="#" class="store-btn">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                    <path
-                        d="M3.18 1.77C2.88 2.09 2.7 2.58 2.7 3.21v17.57c0 .63.18 1.12.48 1.44l.08.07 9.82-9.82v-.27L3.25 1.7l-.07.07z"
-                        fill="#4285F4" />
-                    <path
-                        d="M16.7 15.87l-3.5-3.57v-.22l3.5-3.57.08.04 4.15 2.36c1.18.67 1.18 1.78 0 2.45l-4.15 2.47-.08.04z"
-                        fill="#FBBC04" />
-                    <path d="M16.78 15.83 13.2 12.23 3.18 22.22c.39.42 1.04.47 1.76.05l11.84-6.44" fill="#EA4335" />
-                    <path d="M16.78 8.64 4.94 2.2C4.22 1.78 3.57 1.83 3.18 2.25l10.02 9.98 3.58-3.59z" fill="#34A853" />
-                </svg>
-                <div class="store-text">
-                    <span class="store-label">Get it on</span>
-                    <span class="store-name">Google Play</span>
-                </div>
-            </a>
-        </div>
-    </section>
-
-    <!-- Feature cards — mirrors the app's 3 cards -->
-    <div class="cards-section">
-        <div class="cards">
-            <div class="card-base feat-card reveal">
-                <div class="icon-box icon-green">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M13 2 4.09 12.11H11L10 22 20.5 9.89H13.91L13 2z" fill="white" stroke="white"
-                            stroke-width="0.3" stroke-linejoin="round" />
-                    </svg>
-                </div>
-                <h3>Real-time Sync</h3>
-                <p>Instant updates as users share their locations and make selections.</p>
+        <!-- How it works -->
+        <section class="band" id="how-it-works">
+            <div class="wrap">
+                <p class="eyebrow">How it works</p>
+                <h2>From &ldquo;where should we meet?&rdquo; to directions in under a minute.</h2>
+                <ol class="steps">
+                    <li>
+                        <span class="step-num">1</span>
+                        <h3>Share a link</h3>
+                        <p>Start a meetup in one tap and send it by text, WhatsApp, email or QR code.</p>
+                    </li>
+                    <li>
+                        <span class="step-num">2</span>
+                        <h3>Everyone adds a location</h3>
+                        <p>Each person shares where they&rsquo;re starting from. Just tap allow, or type an address. No sign-up.</p>
+                    </li>
+                    <li>
+                        <span class="step-num">3</span>
+                        <h3>See the fairest spots</h3>
+                        <p>We compare real drive times for each person and rank nearby places by how evenly the trip is split.</p>
+                    </li>
+                    <li>
+                        <span class="step-num">4</span>
+                        <h3>Pick one and go</h3>
+                        <p>Chat with the group, pick a spot together, and open directions from where you are.</p>
+                    </li>
+                </ol>
             </div>
+        </section>
 
-            <div class="card-base feat-card reveal" style="transition-delay:0.1s">
-                <div class="icon-box icon-blue">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M9 3 3 6.5v14L9 17l6 3.5 6-3.5V3l-6 3.5L9 3z" stroke="white" stroke-width="2"
-                            stroke-linejoin="round" />
-                        <path d="M9 3v14M15 6.5v14" stroke="white" stroke-width="2" />
-                    </svg>
+        <!-- Features -->
+        <section class="wrap section" id="features">
+            <p class="eyebrow">Features</p>
+            <h2>Everything your group needs, nothing it doesn&rsquo;t.</h2>
+            <div class="features">
+                <div class="feature">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                    <div><h3>Live, shared map</h3><p>Everyone&rsquo;s pin updates in real time, like a group chat on a map.</p></div>
                 </div>
-                <h3>Smart Midpoint</h3>
-                <p>Calculates fair meeting points based on actual drive times.</p>
-            </div>
-
-            <div class="card-base feat-card reveal" style="transition-delay:0.2s">
-                <div class="icon-box icon-green">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <rect x="5" y="11" width="14" height="10" rx="2" stroke="white" stroke-width="2" />
-                        <path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="white" stroke-width="2" stroke-linecap="round" />
-                    </svg>
+                <div class="feature">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" /></svg>
+                    <div><h3>Any size group</h3><p>Two friends or the whole crew. The middle works for everyone who joins.</p></div>
                 </div>
-                <h3>Private &amp; Secure</h3>
-                <p>No account needed. Sessions expire after 6 hours automatically.</p>
-            </div>
-        </div>
-    </div>
-
-    <!-- How It Works -->
-    <section class="section" id="how-it-works">
-        <div class="section-inner">
-            <div class="section-header reveal">
-                <span class="section-tag">How it works</span>
-                <h2 class="section-title">From "where should we meet?"<br>to directions in under a minute.</h2>
-                <p class="section-desc">No accounts. No setup. Just share a link.</p>
-            </div>
-
-            <div class="steps-grid">
-                <div class="card-base step-card reveal">
-                    <div class="step-num">STEP 01</div>
-                    <div class="icon-box icon-green" style="margin-bottom:14px;font-size:20px;">🔗</div>
-                    <h4>Share a link</h4>
-                    <p>Create a session in one tap. Share via text, WhatsApp, or email — however you communicate.</p>
+                <div class="feature">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
+                    <div><h3>Built-in group chat</h3><p>Talk it over right next to the map. No phone numbers needed.</p></div>
                 </div>
-                <div class="card-base step-card reveal" style="transition-delay:0.08s">
-                    <div class="step-num">STEP 02</div>
-                    <div class="icon-box icon-green" style="margin-bottom:14px;font-size:20px;">📍</div>
-                    <h4>Everyone pins their location</h4>
-                    <p>Each person joins and shares where they're starting from. Just tap allow — no sign-up.</p>
+                <div class="feature">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+                    <div><h3>Drive time, not distance</h3><p>Real driving routes for each person, so traffic-heavy roads don&rsquo;t tip the scale.</p></div>
                 </div>
-                <div class="card-base step-card reveal" style="transition-delay:0.16s">
-                    <div class="step-num">STEP 03</div>
-                    <div class="icon-box icon-blue" style="margin-bottom:14px;font-size:20px;">🗺️</div>
-                    <h4>See the fairest midpoint</h4>
-                    <p>The app calculates the fairest meeting point based on real travel time and shows nearby venues.
-                    </p>
+                <div class="feature">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11l19-9-9 19-2-8-8-2z" /></svg>
+                    <div><h3>Directions in one tap</h3><p>Once you pick a spot, each person opens directions from wherever they are.</p></div>
                 </div>
-                <div class="card-base step-card reveal" style="transition-delay:0.24s">
-                    <div class="step-num">STEP 04</div>
-                    <div class="icon-box icon-green" style="margin-bottom:14px;font-size:20px;">✅</div>
-                    <h4>Pick a venue &amp; go</h4>
-                    <p>Browse spots, chat with your group, pick somewhere, and get directions — all in one place.</p>
+                <div class="feature">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>
+                    <div><h3>Private by default</h3><p>No account. Locations are shared only with your group and deleted after 6 hours.</p></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Features / Why -->
-    <section class="section" id="features" style="padding-top:0">
-        <div class="section-inner">
-            <div class="section-header reveal">
-                <span class="section-tag">Features</span>
-                <h2 class="section-title">Everything you need to<br>coordinate your group.</h2>
-            </div>
-
-            <div class="why-grid">
-                <div class="card-base why-card reveal">
-                    <div class="icon-box icon-green flex-shrink-0">⚡</div>
-                    <div>
-                        <h4>Live collaboration</h4>
-                        <p>See everyone's pins update in real time — like a group chat, but on a map.</p>
-                    </div>
+        <!-- CTA -->
+        <section class="wrap cta-wrap">
+            <div class="cta">
+                <div>
+                    <h2>Ready to meet in the middle?</h2>
+                    <p>No sign-up. No setup. Share a link and go.</p>
                 </div>
-                <div class="card-base why-card reveal" style="transition-delay:0.08s">
-                    <div class="icon-box icon-blue flex-shrink-0">👥</div>
-                    <div>
-                        <h4>3+ person sessions</h4>
-                        <p>Not just two people. Bring the whole crew. Midpoint calculation handles any group size.</p>
-                    </div>
-                </div>
-                <div class="card-base why-card reveal" style="transition-delay:0.12s">
-                    <div class="icon-box icon-green flex-shrink-0">💬</div>
-                    <div>
-                        <h4>In-app group chat</h4>
-                        <p>Coordinate without switching apps. Chat right next to the map — no phone numbers needed.</p>
-                    </div>
-                </div>
-                <div class="card-base why-card reveal" style="transition-delay:0.16s">
-                    <div class="icon-box icon-blue flex-shrink-0">🍕</div>
-                    <div>
-                        <h4>Smart venue discovery</h4>
-                        <p>Filter by restaurants, bars, cafés, parks — all within reach of your actual midpoint.</p>
-                    </div>
-                </div>
-                <div class="card-base why-card reveal" style="transition-delay:0.2s">
-                    <div class="icon-box icon-green flex-shrink-0">🧭</div>
-                    <div>
-                        <h4>Instant directions</h4>
-                        <p>Pick a venue and everyone gets their own turn-by-turn route — right from the app.</p>
-                    </div>
-                </div>
-                <div class="card-base why-card reveal" style="transition-delay:0.24s">
-                    <div class="icon-box icon-blue flex-shrink-0">🔒</div>
-                    <div>
-                        <h4>Zero data retention</h4>
-                        <p>Sessions auto-delete after 6 hours. No account required. Your location never persists.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA -->
-    <div class="cta-banner">
-        <div class=" cta-inner reveal">
-            <h2>Ready to meet in the middle?</h2>
-            <p>No sign-up. No setup. Share a link and go.</p>
-            <a href="https://app.meetmeinthemiddle.app" class="btn-green" style="animation:none;margin-bottom:20px;">
-                Create New Meeting &nbsp;→
-            </a>
-            <div class="store-row" style="margin-top:16px;">
-                <a href="#" class="store-btn">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                        <path
-                            d="M17.05 12.54c-.02-2.75 2.25-4.07 2.35-4.14-1.28-1.87-3.27-2.13-3.98-2.16-1.69-.17-3.31 1-4.17 1-.86 0-2.18-.98-3.59-.95C5.84 6.32 4.09 7.38 3.13 9.01c-1.92 3.33-.49 8.25 1.38 10.95.92 1.32 2 2.8 3.43 2.75 1.37-.06 1.89-.88 3.56-.88s2.13.88 3.59.85c1.48-.03 2.42-1.35 3.32-2.67.56-.82.95-1.72 1.17-2.67-2.62-1-2.59-4.69-.83-5.69l-.7-.11z"
-                            fill="#111" />
-                        <path
-                            d="M14.67 4.7c.75-.92 1.25-2.19 1.12-3.47-1.08.05-2.42.74-3.2 1.66-.69.8-1.3 2.1-1.13 3.34 1.21.08 2.46-.62 3.21-1.53z"
-                            fill="#111" />
-                    </svg>
-                    <div class="store-text">
-                        <span class="store-label">Download on the</span>
-                        <span class="store-name">App Store</span>
-                    </div>
-                </a>
-                <a href="#" class="store-btn">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                        <path
-                            d="M3.18 1.77C2.88 2.09 2.7 2.58 2.7 3.21v17.57c0 .63.18 1.12.48 1.44l.08.07 9.82-9.82v-.27L3.25 1.7l-.07.07z"
-                            fill="#4285F4" />
-                        <path
-                            d="M16.7 15.87l-3.5-3.57v-.22l3.5-3.57.08.04 4.15 2.36c1.18.67 1.18 1.78 0 2.45l-4.15 2.47-.08.04z"
-                            fill="#FBBC04" />
-                        <path d="M16.78 15.83 13.2 12.23 3.18 22.22c.39.42 1.04.47 1.76.05l11.84-6.44" fill="#EA4335" />
-                        <path d="M16.78 8.64 4.94 2.2C4.22 1.78 3.57 1.83 3.18 2.25l10.02 9.98 3.58-3.59z"
-                            fill="#34A853" />
-                    </svg>
-                    <div class="store-text">
-                        <span class="store-label">Get it on</span>
-                        <span class="store-name">Google Play</span>
-                    </div>
+                <a href="https://app.meetmeinthemiddle.app" class="btn btn-accent btn-lg">
+                    Start a meetup
+                    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
                 </a>
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
-    <!-- Footer -->
-    <footer>
-        <span class="footer-copy">© 2026 Meet Me in the Middle</span>
-        <div class="footer-links">
-            <a href="https://app.meetmeinthemiddle.app/privacy">Privacy</a>
-            <a href="mailto:support@markyudt.com?subject=Issue Report" class="report-link">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path
-                        d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
-                    <line x1="12" y1="9" x2="12" y2="13" />
-                    <line x1="12" y1="17" x2="12.01" y2="17" />
-                </svg>
-                Report
-            </a>
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <span>&copy; 2026 Meet Me in the Middle</span>
+            <span class="footer-links">
+                <a href="https://app.meetmeinthemiddle.app/privacy">Privacy</a>
+                <a href="mailto:support@markyudt.com?subject=Problem%20report">Report a problem</a>
+            </span>
         </div>
     </footer>
 
     <script>
-        const io = new IntersectionObserver(entries => {
-            entries.forEach(e => {
-                if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-            });
-        }, { threshold: 0.1 });
-        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+        // Hero walkthrough: steps through the story, loops, and can be paused.
+        (function () {
+            var demo = document.getElementById('demo');
+            var text = document.getElementById('d-text');
+            var num = document.getElementById('d-num');
+            var btn = document.getElementById('d-btn');
+            var pause = document.getElementById('d-pause');
+            var durations = [1600, 1300, 1300, 1700, 1500, 1900, 2300, 900];
+            var captions = ['Send the link to your group', 'Everyone adds their location', 'Everyone adds their location',
+                'We compare real drive times', 'We find the middle', 'You pick the fairest spot',
+                'You pick the fairest spot', 'You pick the fairest spot'];
+            var nums = [1, 2, 2, 3, 3, 4, 4, 4];
+            var step = 0, timer = null, paused = false;
+
+            function render() {
+                demo.setAttribute('data-step', step);
+                text.textContent = captions[step];
+                num.textContent = nums[step];
+                btn.textContent = step === 6 ? 'Picked! See you at 7' : 'Pick this spot';
+            }
+            function tick() {
+                timer = setTimeout(function () {
+                    step = (step + 1) % durations.length;
+                    render();
+                    tick();
+                }, durations[step]);
+            }
+            function setPaused(p) {
+                paused = p;
+                demo.classList.toggle('is-paused', p);
+                pause.setAttribute('aria-label', p ? 'Play demo' : 'Pause demo');
+                clearTimeout(timer);
+                if (!p) tick();
+            }
+            pause.addEventListener('click', function () { setPaused(!paused); });
+
+            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                step = 6; render(); setPaused(true);
+            } else {
+                render(); tick();
+            }
+        })();
     </script>
 </body>
 

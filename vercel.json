@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/archive", "destination": "/", "permanent": false },
+    { "source": "/archive/:path*", "destination": "/", "permanent": false }
+  ]
+}
